@@ -1,0 +1,10 @@
+bin/
+obj/
+*.o
+*.exe
+*.depend
+*.layout
+*.asv
+# fichiers de resultats ecrits par le programme
+/ve
+/vs
